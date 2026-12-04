@@ -18,6 +18,5 @@ const OUTPUT_DIR = "/output";
 const OUTPUT_FILE = join(OUTPUT_DIR, "entry.txt");
 
 mkdirSync(OUTPUT_DIR, { recursive: true });
-chmodSync(OUTPUT_DIR, 0o755);
 writeFileSync(OUTPUT_FILE, ENTRY, "utf8");
 chmodSync(OUTPUT_FILE, 0o644);
